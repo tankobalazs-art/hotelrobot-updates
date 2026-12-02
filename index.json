@@ -1,4 +1,6 @@
 {
   "about": "Update feed for HotelRobot. The site reads this file every hour and imports every listed file whose content changed.",
-  "files": []
+  "files": [
+    "updates/2026-12-02-lg-image.json"
+  ]
 }

@@ -1,0 +1,11 @@
+{
+ "_meta": {"version": "feed-2026-12-02-lg-image", "checked_at": "2026-12-02"},
+ "sources": {},
+ "robots": [
+  {"slug": "lg-cloi-servebot-door", "manufacturer": "lg", "merge": true, "specs": {},
+   "media": [
+    {"type": "image", "url": "https://www.lgcorp.com/media/images/52177", "credit": "© LG", "source_url": "https://www.lgcorp.com/media/release/26533", "title": "LG CLOi ServeBot (door type) – product image", "sort": 0},
+    {"type": "image", "url": "https://www.therobotreport.com/wp-content/uploads/2024/06/633401_lg_cloi_servebot_door_type-featured.jpg", "credit": "© LG Electronics, via The Robot Report", "source_url": "https://www.therobotreport.com/lg-introduces-door-type-cloi-servebot-deliveries-healthcare-settings/", "title": "LG CLOi ServeBot (door type) – product image", "sort": 1}
+   ]}
+ ]
+}
