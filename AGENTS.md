@@ -12,7 +12,7 @@ HotelRobot is an independent, multi-brand database of commercial service robots 
 4. **No prices** unless the manufacturer publishes a public list price with currency, country and date.
 5. **New robots** get `"review": "auto_extracted"` and `"created_at"` = today. Only add models that are currently sold and relevant to hotels, restaurants, offices, retail, healthcare or facility management. Need at least: name, category, product_url, 3+ sourced specs (dimensions preferred) and one image.
 6. **Images:** direct image URLs from the manufacturer's own site/CDN only, with `credit` "© Manufacturer". Avoid URLs with expiring signatures (`sign=`, `Expires=`, `t=`); if a manufacturer only offers signed URLs, skip images for that model.
-7. **Videos:** only from the manufacturer's official YouTube channel; give the 11-character video ID.
+7. **Videos:** only from the manufacturer's official YouTube channel; give the 11-character video ID. Before adding, confirm the video is public and embeddable: https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=ID&format=json must return a title (not 401/404). To take down a broken video on an existing robot, add it under a `"merge": true` entry with `{"type": "video", "youtube": "ID", "status": "removed"}`; images can be removed the same way with their `url`.
 8. **Corrections:** to change an existing value, add the robot with `"merge": true` and the corrected spec under the same field and kind, citing the newer source. The site keeps the old value in its history and shows the change publicly.
 9. **Do not** add suppliers or comparisons here, do not touch slugs of existing robots, and do not delete files listed in `index.json`.
 10. If nothing verifiable happened in a week, commit nothing.
