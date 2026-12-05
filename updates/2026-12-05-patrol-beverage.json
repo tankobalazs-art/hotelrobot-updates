@@ -1,0 +1,413 @@
+{
+ "_meta": {
+  "version": "feed-2026-12-05-patrol-beverage",
+  "checked_at": "2026-12-05"
+ },
+ "sources": {
+  "robotnik_watcher_page": {
+   "title": "RB-WATCHER product page",
+   "publisher": "Robotnik",
+   "url": "https://robotnik.eu/products/mobile-robots/rb-watcher/",
+   "type": "manufacturer_page"
+  },
+  "robotnik_watcher_ds": {
+   "title": "RB-WATCHER datasheet 2024",
+   "publisher": "Robotnik",
+   "url": "https://robotnik.eu/wp-content/uploads/2024/03/Robotnik_Datasheet_RB-WATCHER_2024.pdf",
+   "type": "manufacturer_datasheet"
+  },
+  "genrobots_watcher_xl": {
+   "title": "RB-WATCHER XL product page",
+   "publisher": "Generation Robots (FR distributor)",
+   "url": "https://www.generationrobots.com/en/404400-rb-watcher-xl-autonomous-surveillance-robot.html",
+   "type": "distributor_page"
+  },
+  "enova_pguard_page": {
+   "title": "PGuard product page",
+   "publisher": "Enova Robotics",
+   "url": "https://enovarobotics.eu/en-pguard/",
+   "type": "manufacturer_page"
+  },
+  "enova_pguard_di": {
+   "title": "P-Guard listing supplied by the manufacturer",
+   "publisher": "Enova Robotics on DirectIndustry",
+   "url": "https://www.directindustry.com/prod/enova-robotics/product-177187-2842396.html",
+   "type": "manufacturer_page"
+  },
+  "elite_barista_page": {
+   "title": "RoboBarista solution page",
+   "publisher": "Elite Robots",
+   "url": "https://www.eliterobots.com/solutions/barista",
+   "type": "manufacturer_page"
+  }
+ },
+ "manufacturers": [
+  {
+   "slug": "robotnik",
+   "name": "Robotnik",
+   "country": "ES",
+   "website": "https://robotnik.eu/",
+   "summary": "Spanish maker of mobile robots and mobile manipulators for inspection, security, logistics and research."
+  },
+  {
+   "slug": "enova-robotics",
+   "name": "Enova Robotics",
+   "country": "FR",
+   "website": "https://enovarobotics.eu/",
+   "summary": "Franco-Tunisian maker of the PGuard autonomous outdoor security robot."
+  },
+  {
+   "slug": "elite-robots",
+   "name": "Elite Robots",
+   "country": "CN",
+   "website": "https://www.eliterobots.com/",
+   "summary": "Chinese maker of collaborative robot arms and the RoboBarista robotic coffee station."
+  }
+ ],
+ "robots": [
+  {
+   "slug": "robotnik-rb-watcher",
+   "manufacturer": "robotnik",
+   "name": "Robotnik RB-WATCHER",
+   "generation": "RB-WATCHER",
+   "category": "security-patrol",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "patrol"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "industrial",
+    "facility-management",
+    "hospitality",
+    "transport"
+   ],
+   "summary": "Four-wheel patrol robot for indoor and outdoor sites with a bi-spectral pan-tilt-zoom camera, people and vehicle detection and live alarms. The maker quotes up to 5 hours of autonomy and 2.5 m/s.",
+   "limitations": [
+    "An older article lists 790 × 614 × 856 mm and 62 kg for an earlier version; the 2024 datasheet values are shown."
+   ],
+   "product_url": "https://robotnik.eu/products/mobile-robots/rb-watcher/",
+   "specs": {
+    "length_mm": [
+     731,
+     "manufacturer",
+     "robotnik_watcher_ds"
+    ],
+    "width_mm": [
+     614,
+     "manufacturer",
+     "robotnik_watcher_ds"
+    ],
+    "height_mm": [
+     904,
+     "manufacturer",
+     "robotnik_watcher_ds"
+    ],
+    "weight_kg": [
+     73,
+     "manufacturer",
+     "robotnik_watcher_ds"
+    ],
+    "payload_kg": [
+     50,
+     "manufacturer",
+     "robotnik_watcher_ds"
+    ],
+    "max_speed_ms": [
+     2.5,
+     "manufacturer",
+     "robotnik_watcher_page"
+    ],
+    "runtime_max_h": [
+     5,
+     "manufacturer",
+     "robotnik_watcher_page"
+    ],
+    "patrol_autonomy": [
+     "Up to 5 h",
+     "manufacturer",
+     "robotnik_watcher_page"
+    ],
+    "battery": [
+     "48 V DC, 15 Ah (UN38.3); charging station",
+     "manufacturer",
+     "robotnik_watcher_page"
+    ],
+    "ingress_protection": [
+     "IP54",
+     "manufacturer",
+     "robotnik_watcher_page"
+    ],
+    "connectivity": [
+     "Wi-Fi 802.11ac, Bluetooth 4.0, 5G router, GPS",
+     "manufacturer",
+     "robotnik_watcher_page"
+    ],
+    "sensors": [
+     "RGB-D camera, 3D LiDAR, bi-spectral pan-tilt-zoom camera, microphone",
+     "manufacturer",
+     "robotnik_watcher_page"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://robotnik.eu/wp-content/uploads/2024/07/Robotnik-RB-WATCHER-2.png",
+     "credit": "© Robotnik",
+     "source_url": "https://robotnik.eu/products/mobile-robots/rb-watcher/",
+     "title": "Robotnik RB-WATCHER – product image"
+    }
+   ]
+  },
+  {
+   "slug": "robotnik-rb-watcher-xl",
+   "manufacturer": "robotnik",
+   "name": "Robotnik RB-WATCHER XL",
+   "generation": "RB-WATCHER XL",
+   "category": "security-patrol",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "patrol"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "industrial",
+    "facility-management",
+    "transport"
+   ],
+   "summary": "Larger outdoor version of the RB-WATCHER patrol robot for perimeters and industrial sites, listed by a French distributor at 75 kg and 1.5 m/s.",
+   "limitations": [
+    "All figures so far come from a distributor; autonomy is not published."
+   ],
+   "product_url": "https://robotnik.eu/products/mobile-robots/rb-watcher/",
+   "specs": {
+    "length_mm": [
+     873,
+     "distributor",
+     "genrobots_watcher_xl"
+    ],
+    "width_mm": [
+     670,
+     "distributor",
+     "genrobots_watcher_xl"
+    ],
+    "height_mm": [
+     953,
+     "distributor",
+     "genrobots_watcher_xl"
+    ],
+    "weight_kg": [
+     75,
+     "distributor",
+     "genrobots_watcher_xl"
+    ],
+    "payload_kg": [
+     40,
+     "distributor",
+     "genrobots_watcher_xl",
+     "Up to."
+    ],
+    "max_speed_ms": [
+     1.5,
+     "distributor",
+     "genrobots_watcher_xl"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://robotnik.eu/wp-content/uploads/2025/10/Robotnik-_RB-WATCHER-XL.jpg",
+     "credit": "© Robotnik",
+     "source_url": "https://robotnik.eu/products/mobile-robots/rb-watcher/",
+     "title": "Robotnik RB-WATCHER XL – product image"
+    }
+   ]
+  },
+  {
+   "slug": "enova-pguard",
+   "manufacturer": "enova-robotics",
+   "name": "Enova PGuard",
+   "generation": "PGuard",
+   "category": "security-patrol",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "patrol"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "industrial",
+    "facility-management",
+    "transport"
+   ],
+   "summary": "Large all-terrain security robot for perimeter and site patrols with panoramic and thermal cameras. The maker quotes 8 hours of continuous patrol, 12 km/h and a 2-hour full charge.",
+   "limitations": [
+    "At 1,100 mm wide it is built for outdoor perimeters rather than hotel corridors."
+   ],
+   "product_url": "https://enovarobotics.eu/en-pguard/",
+   "specs": {
+    "length_mm": [
+     1500,
+     "manufacturer",
+     "enova_pguard_di"
+    ],
+    "width_mm": [
+     1100,
+     "manufacturer",
+     "enova_pguard_di"
+    ],
+    "height_mm": [
+     1600,
+     "manufacturer",
+     "enova_pguard_di"
+    ],
+    "weight_kg": [
+     250,
+     "manufacturer",
+     "enova_pguard_di",
+     "Total weight including payload."
+    ],
+    "max_speed_ms": [
+     3.33,
+     "manufacturer",
+     "enova_pguard_page",
+     "Stated as 12 km/h."
+    ],
+    "runtime_max_h": [
+     8,
+     "manufacturer",
+     "enova_pguard_page"
+    ],
+    "patrol_autonomy": [
+     "8 h continuous patrol",
+     "manufacturer",
+     "enova_pguard_page"
+    ],
+    "charging_time_h": [
+     2,
+     "manufacturer",
+     "enova_pguard_page",
+     "Full charge; returns to its station automatically."
+    ],
+    "battery": [
+     "About 3,000 recharge cycles",
+     "manufacturer",
+     "enova_pguard_page"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://enovarobotics.eu/wp-content/uploads/2021/04/pguardsecurity-scaled.jpg",
+     "credit": "© Enova Robotics",
+     "source_url": "https://enovarobotics.eu/en-pguard/",
+     "title": "Enova PGuard – product image"
+    }
+   ]
+  },
+  {
+   "slug": "elite-robobarista",
+   "manufacturer": "elite-robots",
+   "name": "Elite Robots RoboBarista",
+   "generation": "RoboBarista (single arm)",
+   "category": "beverage",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "coffee-making"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "hospitality",
+    "offices",
+    "retail",
+    "transport"
+   ],
+   "summary": "Self-service robotic coffee station with a cobot arm and a Swiss EVERSYS machine on about 1 m² of floor. The maker lists about 50 cups per hour and 10+ drink types.",
+   "limitations": [
+    "The same page also advertises up to 60 cups per hour; the spec table says about 50.",
+    "Figures shown are for the single-arm version; a dual-arm version is also offered."
+   ],
+   "product_url": "https://www.eliterobots.com/solutions/barista",
+   "specs": {
+    "length_mm": [
+     1000,
+     "manufacturer",
+     "elite_barista_page"
+    ],
+    "width_mm": [
+     1000,
+     "manufacturer",
+     "elite_barista_page"
+    ],
+    "height_mm": [
+     1600,
+     "manufacturer",
+     "elite_barista_page"
+    ],
+    "weight_kg": [
+     200,
+     "manufacturer",
+     "elite_barista_page",
+     "Approximately."
+    ],
+    "cups_per_hour": [
+     50,
+     "manufacturer",
+     "elite_barista_page",
+     "Spec table; the headline says up to 60 cups/h."
+    ],
+    "battery": [
+     "Mains powered: 2 kW rated, 3 kW peak",
+     "manufacturer",
+     "elite_barista_page"
+    ],
+    "compartments": [
+     "Refill in 5 min, 100 cups per load",
+     "manufacturer",
+     "elite_barista_page"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.prod.website-files.com/6606a41edd35aa51454cc91c/6980b133ab270b1bd8400486_robobarista.avif",
+     "credit": "© Elite Robots",
+     "source_url": "https://www.eliterobots.com/solutions/barista",
+     "title": "Elite Robots RoboBarista – product image"
+    }
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "slug": "robotnik-rb-watcher-vs-rb-watcher-xl-vs-enova-pguard",
+   "robots": [
+    "robotnik-rb-watcher",
+    "robotnik-rb-watcher-xl",
+    "enova-pguard"
+   ],
+   "title": "Robotnik RB-WATCHER vs RB-WATCHER XL vs Enova PGuard",
+   "intro": "Three patrol robots sold in Europe, from a compact indoor-and-outdoor unit to a large perimeter vehicle. The choice usually comes down to where the robot must go and how long it has to patrol between charges.",
+   "points": [
+    "The RB-WATCHER is the most compact (731 × 614 mm) and the only one rated for indoor and outdoor use (IP54).",
+    "Enova PGuard lists the longest autonomy (8 h) and the highest speed (12 km/h), but it is 1,100 mm wide and weighs 250 kg including payload.",
+    "RB-WATCHER XL figures come from a distributor and its autonomy is not published."
+   ]
+  }
+ ]
+}
