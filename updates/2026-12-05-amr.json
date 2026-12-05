@@ -1,0 +1,338 @@
+{
+ "_meta": {
+  "version": "feed-2026-12-05-amr",
+  "checked_at": "2026-12-05"
+ },
+ "sources": {
+  "mir250_specs": {
+   "title": "MiR250 specifications",
+   "publisher": "Mobile Industrial Robots",
+   "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+   "type": "manufacturer_page"
+  },
+  "mir1350_specs": {
+   "title": "MiR1350 specifications",
+   "publisher": "Mobile Industrial Robots",
+   "url": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications",
+   "type": "manufacturer_page"
+  },
+  "pudu_t150_page": {
+   "title": "PUDU T150 product page",
+   "publisher": "Pudu Robotics",
+   "url": "https://www.pudurobotics.com/en/products/pudut150",
+   "type": "manufacturer_page"
+  }
+ },
+ "manufacturers": [
+  {
+   "slug": "mir",
+   "name": "Mobile Industrial Robots (MiR)",
+   "country": "DK",
+   "website": "https://mobile-industrial-robots.com/",
+   "summary": "Danish maker of autonomous mobile robots for internal logistics in hospitals, factories and warehouses."
+  }
+ ],
+ "robots": [
+  {
+   "slug": "mir-mir250",
+   "manufacturer": "mir",
+   "name": "MiR250",
+   "generation": "MiR250",
+   "category": "industrial-amr",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "material-transport",
+    "towing"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "healthcare",
+    "industrial",
+    "hospitality"
+   ],
+   "summary": "Low autonomous mobile robot that carries up to 250 kg on an 800 × 580 mm top surface at up to 2 m/s. With its minimised footprint setup it works in corridors from 850 mm wide.",
+   "limitations": [
+    "Indoor use; the default setup needs a 1,450 mm corridor.",
+    "Top modules, carts or hooks for linen and supply transport are separate accessories."
+   ],
+   "product_url": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "specs": {
+    "length_mm": [
+     800,
+     "manufacturer",
+     "mir250_specs"
+    ],
+    "width_mm": [
+     580,
+     "manufacturer",
+     "mir250_specs"
+    ],
+    "height_mm": [
+     300,
+     "manufacturer",
+     "mir250_specs"
+    ],
+    "weight_kg": [
+     94,
+     "manufacturer",
+     "mir250_specs"
+    ],
+    "payload_kg": [
+     250,
+     "manufacturer",
+     "mir250_specs",
+     "Load surface 800 × 580 mm."
+    ],
+    "max_speed_ms": [
+     2.0,
+     "manufacturer",
+     "mir250_specs"
+    ],
+    "runtime": [
+     "Up to 17 h 30 min active operation; charging ratio up to 1:16",
+     "manufacturer",
+     "mir250_specs"
+    ],
+    "runtime_max_h": [
+     17.5,
+     "manufacturer",
+     "mir250_specs"
+    ],
+    "min_pass_width_mm": [
+     850,
+     "manufacturer",
+     "mir250_specs",
+     "Operational corridor width with minimised footprint; 1,450 mm with default setup."
+    ],
+    "max_gap_mm": [
+     20,
+     "manufacturer",
+     "mir250_specs"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://a.storyblok.com/f/230581/2000x1248/71f728b230/mir250-transparent.png",
+     "credit": "© Mobile Industrial Robots",
+     "source_url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+     "title": "MiR250 – product image"
+    }
+   ]
+  },
+  {
+   "slug": "mir-mir1350",
+   "manufacturer": "mir",
+   "name": "MiR1350",
+   "generation": "MiR1350",
+   "category": "industrial-amr",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "material-transport"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "industrial",
+    "healthcare"
+   ],
+   "summary": "Heavy-duty autonomous mobile robot for pallets and large carts, rated for 1,350 kg at up to 1.2 m/s. It charges at a ratio of up to 1:12.",
+   "limitations": [
+    "Indoor use only; the default setup needs an 1,800 mm corridor.",
+    "Built for heavy loads, so it is far larger than hotel delivery robots."
+   ],
+   "product_url": "https://mobile-industrial-robots.com/products/robots/mir1350",
+   "specs": {
+    "length_mm": [
+     1350,
+     "manufacturer",
+     "mir1350_specs"
+    ],
+    "width_mm": [
+     910,
+     "manufacturer",
+     "mir1350_specs"
+    ],
+    "height_mm": [
+     322,
+     "manufacturer",
+     "mir1350_specs"
+    ],
+    "weight_kg": [
+     244,
+     "manufacturer",
+     "mir1350_specs"
+    ],
+    "payload_kg": [
+     1350,
+     "manufacturer",
+     "mir1350_specs",
+     "Load surface 1,304 × 864 mm."
+    ],
+    "max_speed_ms": [
+     1.2,
+     "manufacturer",
+     "mir1350_specs"
+    ],
+    "runtime": [
+     "Up to 10 h active operation; charging ratio up to 1:12",
+     "manufacturer",
+     "mir1350_specs"
+    ],
+    "runtime_max_h": [
+     10,
+     "manufacturer",
+     "mir1350_specs"
+    ],
+    "min_pass_width_mm": [
+     1200,
+     "manufacturer",
+     "mir1350_specs",
+     "Operational corridor width with minimised footprint; 1,800 mm with default setup."
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://a.storyblok.com/f/230581/2000x1248/c78fdbb2b7/mir1350-transparent.png",
+     "credit": "© Mobile Industrial Robots",
+     "source_url": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications",
+     "title": "MiR1350 – product image"
+    }
+   ]
+  },
+  {
+   "slug": "pudu-t150",
+   "manufacturer": "pudu",
+   "name": "PUDU T150",
+   "generation": "T150",
+   "category": "industrial-amr",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "material-transport"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "industrial",
+    "healthcare",
+    "hospitality"
+   ],
+   "summary": "Light-payload autonomous transport robot for up to 150 kg that passes through 600 mm and charges from 0 to 90 % in about two hours. A lifting version is also offered.",
+   "limitations": [
+    "The 12 h runtime is published for operation without load."
+   ],
+   "product_url": "https://www.pudurobotics.com/en/products/pudut150",
+   "specs": {
+    "length_mm": [
+     835,
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "width_mm": [
+     500,
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "height_mm": [
+     1350,
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "weight_kg": [
+     65,
+     "manufacturer",
+     "pudu_t150_page",
+     "Standard version; 81 kg with lifting module."
+    ],
+    "payload_kg": [
+     150,
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "max_speed_ms": [
+     1.2,
+     "manufacturer",
+     "pudu_t150_page",
+     "0.2–1.2 m/s."
+    ],
+    "runtime_max_h": [
+     12,
+     "manufacturer",
+     "pudu_t150_page",
+     "No load."
+    ],
+    "charging_time_h": [
+     2,
+     "manufacturer",
+     "pudu_t150_page",
+     "0–90 %."
+    ],
+    "battery": [
+     "30 Ah; battery swap, auto-charging or wired",
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "min_pass_width_mm": [
+     600,
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "max_threshold_mm": [
+     20,
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "max_gap_mm": [
+     35,
+     "manufacturer",
+     "pudu_t150_page"
+    ],
+    "elevator": [
+     "Lift, e-gate and pager integration; API",
+     "manufacturer",
+     "pudu_t150_page"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.pudutech.com/S1_head_pc_9ef3d31693.webp",
+     "credit": "© Pudu Robotics",
+     "source_url": "https://www.pudurobotics.com/en/products/pudut150",
+     "title": "PUDU T150 – product image"
+    }
+   ]
+  },
+  {
+   "slug": "pudu-t300",
+   "manufacturer": "pudu",
+   "merge": true,
+   "category": "industrial-amr",
+   "tasks": [
+    "material-transport"
+   ]
+  },
+  {
+   "slug": "pudu-flashbot-arm",
+   "manufacturer": "pudu",
+   "merge": true,
+   "category": "mobile-manipulator",
+   "tasks": [
+    "room-delivery",
+    "multi-floor-delivery",
+    "manipulation"
+   ]
+  }
+ ]
+}
