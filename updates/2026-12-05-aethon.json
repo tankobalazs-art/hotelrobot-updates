@@ -1,0 +1,145 @@
+{
+ "_meta": {
+  "version": "feed-2026-12-05-aethon",
+  "checked_at": "2026-12-05"
+ },
+ "sources": {
+  "aethon_t3_page": {
+   "title": "T3 Autonomous Mobile Robot",
+   "publisher": "Aethon",
+   "url": "https://aethon.com/t3/",
+   "type": "manufacturer_page"
+  },
+  "swisspost_tug": {
+   "title": "Indoor robots: Aethon TUG T2.5/T3/T3XL technical data",
+   "publisher": "Swiss Post (operator and distributor in Switzerland)",
+   "url": "https://www.post.ch/-/media/portal-opp/e/dokumente/indoor-roboter-technische-angaben.pdf",
+   "type": "distributor_datasheet"
+  }
+ },
+ "manufacturers": [
+  {
+   "slug": "aethon",
+   "name": "Aethon",
+   "country": "US",
+   "website": "https://aethon.com/",
+   "summary": "US maker of the TUG autonomous cart-hauling robots used in hospitals and hotels, operated in Swiss hospitals by Swiss Post."
+  }
+ ],
+ "robots": [
+  {
+   "slug": "aethon-t3",
+   "manufacturer": "aethon",
+   "name": "Aethon T3 (TUG)",
+   "generation": "T3",
+   "category": "industrial-amr",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "material-transport",
+    "towing"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "healthcare",
+    "hospitality"
+   ],
+   "summary": "Autonomous robot that picks up and drops off carts with linen, meals, waste or supplies in hospitals and rides lifts on its own. The maker rates the standard T3 at 750 lb (about 340 kg) and the longer T3 XL at 1,000 lb.",
+   "limitations": [
+    "Swiss Post's datasheet lists 453.6 kg for the T3 and 740 kg for the T3XL, which differs from the manufacturer's current figures; the manufacturer value is shown.",
+    "Dimensions and battery type come from the Swiss Post datasheet."
+   ],
+   "product_url": "https://aethon.com/t3/",
+   "specs": {
+    "payload_kg": [
+     340,
+     "manufacturer",
+     "aethon_t3_page",
+     "Stated as 750 lb; T3 XL 1,000 lb."
+    ],
+    "runtime": [
+     "12 h with auto charging",
+     "manufacturer",
+     "aethon_t3_page"
+    ],
+    "runtime_max_h": [
+     12,
+     "manufacturer",
+     "aethon_t3_page",
+     "With auto charging."
+    ],
+    "length_mm": [
+     1160,
+     "distributor",
+     "swisspost_tug"
+    ],
+    "width_mm": [
+     570,
+     "distributor",
+     "swisspost_tug"
+    ],
+    "height_mm": [
+     1220,
+     "distributor",
+     "swisspost_tug"
+    ],
+    "max_speed_ms": [
+     1.0,
+     "distributor",
+     "swisspost_tug",
+     "Operational speed."
+    ],
+    "min_turn_width_mm": [
+     1270,
+     "distributor",
+     "swisspost_tug",
+     "Turning envelope; rotates about its centre."
+    ],
+    "navigation": [
+     "Overlapping laser, sonar and infrared sensors",
+     "distributor",
+     "swisspost_tug"
+    ],
+    "connectivity": [
+     "Wi-Fi or 900 MHz; remote support via VPN",
+     "distributor",
+     "swisspost_tug"
+    ],
+    "elevator": [
+     "Rides lifts autonomously; scheduled runs and on-demand calls",
+     "distributor",
+     "swisspost_tug"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.aethon.com/wp-content/uploads/2023/11/Aethon_QuadroPickingUp.png",
+     "credit": "© Aethon",
+     "source_url": "https://aethon.com/t3/",
+     "title": "Aethon T3 – picking up a cart"
+    }
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "slug": "aethon-t3-vs-pudu-t300-vs-mir-mir250",
+   "robots": [
+    "aethon-t3",
+    "pudu-t300",
+    "mir-mir250"
+   ],
+   "title": "Aethon T3 vs PUDU T300 vs MiR250",
+   "intro": "Three autonomous mobile robots in the 250–340 kg class for moving linen, meals and supplies in hospitals, large hotels and light industry.",
+   "points": [
+    "Highest rated payload: Aethon T3 (750 lb, about 340 kg), then PUDU T300 (300 kg) and MiR250 (250 kg).",
+    "MiR250 is the lowest and fastest of the three: 300 mm high and up to 2.0 m/s; its top surface carries the load directly or through add-on modules.",
+    "Aethon T3 picks up and drops off carts on its own; its dimensions come from the Swiss Post datasheet."
+   ]
+  }
+ ]
+}
