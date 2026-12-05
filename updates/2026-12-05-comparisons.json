@@ -1,0 +1,77 @@
+{
+ "_meta": {
+  "version": "feed-2026-12-05-comparisons",
+  "checked_at": "2026-12-05"
+ },
+ "sources": {},
+ "comparisons": [
+  {
+   "slug": "yunji-upc40-vs-pudu-cc1-pro-vs-gausium-phantas-vs-keenon-kleenbot-c40",
+   "robots": [
+    "yunji-upc40",
+    "pudu-cc1-pro",
+    "gausium-phantas",
+    "keenon-kleenbot-c40"
+   ],
+   "title": "Yunji UPC40 vs PUDU CC1 Pro vs Gausium Phantas vs Keenon KLEENBOT C40",
+   "intro": "Four compact multi-mode cleaning robots for hotels, offices and retail floors that scrub, sweep, vacuum and mop. The table shows which model leads on each published figure; there is no overall score.",
+   "points": [
+    "Yunji UPC40 lists the largest clean water tank of the four (20 L), against 16 L for the Keenon C40 and 15 L for the PUDU CC1 Pro; our Phantas record has no tank volume.",
+    "Gausium Phantas is the smallest and lightest (540 × 440 mm, 53 kg) and lists the longest runtime (14 h, mode-dependent).",
+    "Area rates are not directly comparable: Yunji publishes only a theoretical maximum (1,500 m²/h), Keenon a practical rate (1,100 m²/h), PUDU a practical range (700–1,000 m²/h) and Gausium both.",
+    "The Keenon C40 dimensions come from a distributor and still await manufacturer confirmation."
+   ]
+  },
+  {
+   "slug": "yunji-gogo-vs-keenon-butlerbot-w3-vs-pudu-flashbot-max-vs-lg-cloi-servebot-door",
+   "robots": [
+    "yunji-gogo",
+    "keenon-butlerbot-w3",
+    "pudu-flashbot-max",
+    "lg-cloi-servebot-door"
+   ],
+   "title": "Yunji GOGO vs Keenon BUTLERBOT W3 vs PUDU FlashBot Max vs LG CLOi ServeBot (door type)",
+   "intro": "Four enclosed delivery robots for hotel room service and amenity runs that ride lifts on their own. The choice usually comes down to corridor width, payload and how long the robot runs between charges.",
+   "points": [
+    "Narrowest published passage width: Yunji GOGO (550 mm) and PUDU FlashBot Max (600 mm); the Keenon W3 needs 700 mm.",
+    "Highest published payload: LG CLOi ServeBot door type (30 kg); Keenon W3 and FlashBot Max 20 kg; Yunji GOGO 15 kg.",
+    "Longest published runtime: Keenon W3 and LG (12 h each); FlashBot Max 9 h; Yunji GOGO up to 8 h unloaded.",
+    "The FlashBot Max payload figure comes from a distributor; check it with PUDU before relying on it."
+   ]
+  },
+  {
+   "slug": "ecovacs-deebot-pro-k1-vac-vs-gausium-vacuum-40-vs-lionsbot-r3-vac-vs-softbank-whiz-i",
+   "robots": [
+    "ecovacs-deebot-pro-k1-vac",
+    "gausium-vacuum-40",
+    "lionsbot-r3-vac",
+    "softbank-whiz-i"
+   ],
+   "title": "ECOVACS DEEBOT PRO K1 VAC vs Gausium Vacuum 40 vs LionsBot R3 Vac vs SoftBank Whiz i",
+   "intro": "Four autonomous vacuum robots for carpeted corridors, offices and lobbies, from compact machines to a wide large-area vacuum.",
+   "points": [
+    "Gausium Vacuum 40 is the large-area machine: 720 mm cleaning width and a 2,300 m²/h theoretical maximum, but it needs 800 mm to pass.",
+    "ECOVACS K1 VAC passes through 520 mm and has a 10 L dustbin; Gausium lists 12 L and LionsBot 6 L.",
+    "SoftBank Whiz i is the lightest (34 kg); the ECOVACS K1 VAC weighs 46 kg.",
+    "ECOVACS and Gausium publish theoretical maximum area rates, while LionsBot and SoftBank publish practical rates, so the rates are not directly comparable."
+   ]
+  },
+  {
+   "slug": "ecovacs-deebot-pro-m1-vs-gausium-scrubber-50-vs-karcher-kira-b-50-vs-nilfisk-liberty-sc50",
+   "robots": [
+    "ecovacs-deebot-pro-m1",
+    "gausium-scrubber-50",
+    "karcher-kira-b-50",
+    "nilfisk-liberty-sc50"
+   ],
+   "title": "ECOVACS DEEBOT PRO M1 vs Gausium Scrubber 50 vs Kärcher KIRA B 50 vs Nilfisk Liberty SC50",
+   "intro": "Four mid-size autonomous scrubber-dryers for large hotel back-of-house areas, retail floors, airports and offices.",
+   "points": [
+    "Largest clean water tank: Kärcher KIRA B 50 (55 L), then ECOVACS M1 (35 L) and Gausium Scrubber 50 (30 L).",
+    "Narrowest published passage: Gausium Scrubber 50 (800 mm); the ECOVACS M1 page says 850 mm while its product PDF says 80 cm.",
+    "ECOVACS M1 is the lighter of the two models with a published weight (121.7 kg against 157 kg for the Scrubber 50).",
+    "Nilfisk publishes only a few figures in our record (width and runtime), so it cannot lead on most compared values yet."
+   ]
+  }
+ ]
+}
