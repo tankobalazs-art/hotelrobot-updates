@@ -1,0 +1,67 @@
+{
+ "_meta": {"version": "feed-2026-12-05-ecovacs-uvd", "checked_at": "2026-12-05"},
+ "sources": {
+  "ecovacs_m1_web": {"title": "DEEBOT PRO M1 product page", "publisher": "ECOVACS Commercial Robotics", "url": "https://www.ecovacscommercial.com/ecovacs-commercial-robotic-floor-scrubber-deebot-pro-m1", "type": "manufacturer_page"},
+  "ecovacs_k1vac_web": {"title": "DEEBOT PRO K1 VAC product page", "publisher": "ECOVACS Commercial Robotics", "url": "https://www.ecovacscommercial.com/ecovacs-commercial-robot-vacuum-deebot-pro-k1-vac", "type": "manufacturer_page"},
+  "uvd_model_c_brochure": {"title": "UVD Robot Model C brochure (Healthcare, 2020)", "publisher": "UVD Robots ApS (hosted by distributor Diamedica)", "url": "https://www.diamedica.lt/uploads/UVD-Robots-Brochure-Model-C-Healthcare-2020-12-Digital.pdf", "type": "manufacturer_datasheet"}
+ },
+ "manufacturers": [
+  {"slug": "ecovacs", "name": "ECOVACS Robotics", "country": "CN", "website": "https://www.ecovacscommercial.com/", "summary": "Chinese robot maker whose commercial division builds autonomous scrubbers and vacuum robots for offices, retail and public buildings."},
+  {"slug": "uvd-robots", "name": "UVD Robots", "country": "DK", "website": "https://uvd.blue-ocean-robotics.com/", "summary": "Danish maker of autonomous UV-C disinfection robots for hospitals, pharmaceutical sites and other facilities, part of Blue Ocean Robotics."}
+ ],
+ "robots": [
+  {"slug": "ecovacs-deebot-pro-m1", "manufacturer": "ecovacs", "name": "ECOVACS DEEBOT PRO M1", "generation": "DEEBOT PRO M1", "category": "cleaning", "status": "published", "review": "auto_extracted", "created_at": "2026-12-05",
+   "tasks": ["scrubbing", "sweeping", "dust-mopping"], "floors": ["hard"], "industries": ["offices", "retail", "hospitality", "transport", "facility-management"],
+   "summary": "Mid-size autonomous scrubber with a 500 mm roller brush and 35-litre clean water tank, rated by the maker at up to 1,200 m² per hour. It refills and drains at its own station and can ride elevators.",
+   "limitations": ["Minimum passable width is 850 mm on the product page but 80 cm in the manufacturer's product PDF.", "The 1,200 m²/h figure is a maximum from the manufacturer's lab; no practical rate is published.", "OrionStar's CleaniBot M1 publishes nearly identical figures; ask both suppliers how the products differ."],
+   "product_url": "https://www.ecovacscommercial.com/ecovacs-commercial-robotic-floor-scrubber-deebot-pro-m1",
+   "specs": {
+    "length_mm": [775, "manufacturer", "ecovacs_m1_web"], "width_mm": [681.5, "manufacturer", "ecovacs_m1_web"], "height_mm": [1012, "manufacturer", "ecovacs_m1_web"],
+    "weight_kg": [121.7, "manufacturer", "ecovacs_m1_web", "Unladen."],
+    "cleaning_width_mm": [500, "manufacturer", "ecovacs_m1_web", "Roller brush width."],
+    "area_rate_theoretical_m2h": [1200, "manufacturer", "ecovacs_m1_web", "Up to; manufacturer lab data."],
+    "clean_tank_l": [35, "manufacturer", "ecovacs_m1_web"], "waste_tank_l": [33, "manufacturer", "ecovacs_m1_web"],
+    "runtime": ["3.5 h scrubbing; 8 h dust mopping", "manufacturer", "ecovacs_m1_web"], "runtime_max_h": [8, "manufacturer", "ecovacs_m1_web", "Dust mopping."],
+    "charging_time_h": [2.5, "manufacturer", "ecovacs_m1_web"],
+    "battery": ["Lithium iron phosphate (LFP), 60 Ah", "manufacturer", "ecovacs_m1_web"],
+    "max_speed_ms": [1.2, "manufacturer", "ecovacs_m1_web"],
+    "min_pass_width_mm": [850, "manufacturer", "ecovacs_m1_web", "Autonomous mode; the product PDF states 80 cm."],
+    "min_turn_width_mm": [1300, "manufacturer", "ecovacs_m1_web", "U-turn, autonomous mode."],
+    "max_slope_deg": [8, "manufacturer", "ecovacs_m1_web"], "max_threshold_mm": [20, "manufacturer", "ecovacs_m1_web"],
+    "sensors": ["LiDAR, ToF sensor, RGB-D sensor, line laser, geomagnetic sensor, air-pressure bumper", "manufacturer", "ecovacs_m1_web"]
+   },
+   "media": [{"type": "image", "url": "https://shopcdnalpha.grainajz.com/category/433863/3365/34e9fa9ea48fea0eaa6e2ef0bd164d48/M1-2.jpg", "credit": "© ECOVACS", "source_url": "https://www.ecovacscommercial.com/ecovacs-commercial-robotic-floor-scrubber-deebot-pro-m1", "title": "ECOVACS DEEBOT PRO M1 – product image"}]},
+  {"slug": "ecovacs-deebot-pro-k1-vac", "manufacturer": "ecovacs", "name": "ECOVACS DEEBOT PRO K1 VAC", "generation": "DEEBOT PRO K1 VAC", "category": "cleaning", "status": "published", "review": "auto_extracted", "created_at": "2026-12-05",
+   "tasks": ["vacuuming", "sweeping", "dust-mopping"], "floors": ["hard", "carpet-low-pile"], "industries": ["offices", "hospitality", "retail", "facility-management"],
+   "summary": "Compact commercial vacuum robot with 20 kPa suction, a 10-litre dustbin and a 440 mm cleaning width. The maker quotes four hours of vacuuming or eight hours of dust mopping per charge.",
+   "limitations": ["The 700 m²/h figure is a maximum; no practical rate is published.", "Noise level is not published."],
+   "product_url": "https://www.ecovacscommercial.com/ecovacs-commercial-robot-vacuum-deebot-pro-k1-vac",
+   "specs": {
+    "length_mm": [558, "manufacturer", "ecovacs_k1vac_web"], "width_mm": [420, "manufacturer", "ecovacs_k1vac_web"], "height_mm": [592, "manufacturer", "ecovacs_k1vac_web"],
+    "weight_kg": [46, "manufacturer", "ecovacs_k1vac_web", "Unladen."],
+    "cleaning_width_mm": [440, "manufacturer", "ecovacs_k1vac_web"],
+    "area_rate_theoretical_m2h": [700, "manufacturer", "ecovacs_k1vac_web", "Maximum."],
+    "suction_pa": [20000, "manufacturer", "ecovacs_k1vac_web", "Stated as 20 kPa."],
+    "dust_capacity_l": [10, "manufacturer", "ecovacs_k1vac_web"],
+    "runtime": ["4 h vacuuming; 8 h dust mopping", "manufacturer", "ecovacs_k1vac_web"], "runtime_max_h": [8, "manufacturer", "ecovacs_k1vac_web", "Dust mopping."],
+    "charging_time_h": [1.5, "manufacturer", "ecovacs_k1vac_web"],
+    "min_pass_width_mm": [520, "manufacturer", "ecovacs_k1vac_web"],
+    "max_slope_deg": [10, "manufacturer", "ecovacs_k1vac_web"], "max_speed_ms": [1.2, "manufacturer", "ecovacs_k1vac_web"]
+   },
+   "media": [{"type": "image", "url": "https://shopcdnalpha.grainajz.com/category/433863/3365/7e47132c09275fc695d6dab82553f8e8/k1vac.jpg", "credit": "© ECOVACS", "source_url": "https://www.ecovacscommercial.com/ecovacs-commercial-robot-vacuum-deebot-pro-k1-vac", "title": "ECOVACS DEEBOT PRO K1 VAC – product image"}]},
+  {"slug": "uvd-robots-model-c", "manufacturer": "uvd-robots", "name": "UVD Robot Model C", "generation": "Model C", "category": "disinfection", "status": "published", "review": "auto_extracted", "created_at": "2026-12-05",
+   "tasks": ["disinfection"], "floors": ["hard"], "industries": ["healthcare", "hospitality", "transport", "education"],
+   "summary": "Autonomous UV-C disinfection robot with 360° lamp coverage. The maker states about 10 minutes for a 25 m² patient room including the bathroom and up to 12,000 m² per two-hour battery cycle.",
+   "limitations": ["Minimum passage width is not published.", "The figures come from a 2020 healthcare brochure; check them against the current datasheet before buying."],
+   "product_url": "https://uvd.blue-ocean-robotics.com/facilities",
+   "specs": {
+    "length_mm": [750, "manufacturer", "uvd_model_c_brochure"], "width_mm": [550, "manufacturer", "uvd_model_c_brochure"], "height_mm": [1780, "manufacturer", "uvd_model_c_brochure"],
+    "weight_kg": [120, "manufacturer", "uvd_model_c_brochure"],
+    "runtime": ["2 h; disinfects up to 12,000 m² per cycle", "manufacturer", "uvd_model_c_brochure"], "runtime_max_h": [2, "manufacturer", "uvd_model_c_brochure"],
+    "charging_time_h": [5, "manufacturer", "uvd_model_c_brochure"],
+    "max_speed_ms": [0.75, "manufacturer", "uvd_model_c_brochure", "Stated as 2.7 km/h."],
+    "connectivity": ["Wi-Fi", "manufacturer", "uvd_model_c_brochure"]
+   },
+   "media": [{"type": "image", "url": "https://uvd.blue-ocean-robotics.com/hubfs/UVD%20Robot%20Model%20C%20-%20product%20_listing%20v.1.png", "credit": "© UVD Robots", "source_url": "https://uvd.blue-ocean-robotics.com/", "title": "UVD Robot Model C – product image"}]}
+ ]
+}
