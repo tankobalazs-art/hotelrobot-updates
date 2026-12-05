@@ -1,0 +1,361 @@
+{
+ "_meta": {
+  "version": "feed-2026-12-05-yunji-datasheets",
+  "checked_at": "2026-12-05"
+ },
+ "sources": {
+  "yunji_gogo_datasheet": {
+   "title": "YUNJI GOGO product datasheet (PDF supplied by the manufacturer, not published online)",
+   "publisher": "Beijing Yunji Technology",
+   "url": "https://en.yunjichina.com.cn/product_up.html",
+   "type": "manufacturer_datasheet"
+  },
+  "yunji_up_datasheet": {
+   "title": "YUNJI UP product datasheet – UP Delivery and UP Cleaning (PDF supplied by the manufacturer, not published online)",
+   "publisher": "Beijing Yunji Technology",
+   "url": "https://en.yunjichina.com.cn/product_up.html",
+   "type": "manufacturer_datasheet"
+  },
+  "yunji_upc40_datasheet": {
+   "title": "YUNJI UPC40 product datasheet (PDF supplied by the manufacturer, not published online)",
+   "publisher": "Beijing Yunji Technology",
+   "url": "https://en.yunjichina.com.cn/product_up.html",
+   "type": "manufacturer_datasheet"
+  }
+ },
+ "robots": [
+  {
+   "slug": "yunji-gogo",
+   "manufacturer": "yunji",
+   "merge": true,
+   "limitations": [
+    "Charging time and loaded runtime are not published in the manufacturer datasheet.",
+    "Threshold (15 mm) and slope (10°) figures apply to an optional configuration.",
+    "Earlier figures from a Japanese distributor (41 L, 63 kg, 13°, 25 mm) differ from the manufacturer datasheet; the manufacturer values are shown."
+   ],
+   "specs": {
+    "length_mm": [
+     490,
+     "manufacturer",
+     "yunji_gogo_datasheet",
+     "Depth."
+    ],
+    "width_mm": [
+     420,
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "height_mm": [
+     1000,
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "weight_kg": [
+     53,
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "payload_kg": [
+     15,
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "compartments": [
+     "2 compartments: upper 40 L (409×320×315 mm), lower 30 L (409×320×235 mm)",
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "compartment_volume_l": [
+     70,
+     "manufacturer",
+     "yunji_gogo_datasheet",
+     "Total (40 + 30 L)."
+    ],
+    "max_speed_ms": [
+     1.5,
+     "manufacturer",
+     "yunji_gogo_datasheet",
+     "Normal 0.7–0.9 m/s; 1.5 m/s maximum."
+    ],
+    "min_pass_width_mm": [
+     550,
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "max_threshold_mm": [
+     15,
+     "manufacturer",
+     "yunji_gogo_datasheet",
+     "Optional configuration."
+    ],
+    "max_gap_mm": [
+     40,
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "max_slope_deg": [
+     10,
+     "manufacturer",
+     "yunji_gogo_datasheet",
+     "Optional configuration."
+    ],
+    "runtime": [
+     "Up to 8 h unloaded",
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "runtime_max_h": [
+     8,
+     "manufacturer",
+     "yunji_gogo_datasheet",
+     "Unloaded."
+    ],
+    "elevator": [
+     "Autonomous lift riding; lift requirements: cabin ≥1100 mm, door ≥800 mm, rated load ≥300 kg, CAN or Ethernet interface",
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ],
+    "connectivity": [
+     "Open API (Ethernet, serial, parallel, USB); HDOS platform links to PMS, hospital information systems and room controls",
+     "manufacturer",
+     "yunji_gogo_datasheet"
+    ]
+   }
+  },
+  {
+   "slug": "yunji-up",
+   "manufacturer": "yunji",
+   "merge": true,
+   "name": "Yunji UP Delivery",
+   "category": "delivery",
+   "status": "published",
+   "tasks": [
+    "room-delivery",
+    "multi-floor-delivery"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "hospitality",
+    "healthcare"
+   ],
+   "summary": "Compact delivery robot with four automatic doors and two 23-litre compartments that can be split into one, two or three spaces. The manufacturer quotes 13 hours of runtime and a 55 cm minimum passage width.",
+   "limitations": [
+    "Maximum speed and charging time are not published in the manufacturer datasheet.",
+    "Figures come from a manufacturer datasheet that is not published online."
+   ],
+   "product_url": "https://en.yunjichina.com.cn/product_up.html",
+   "specs": {
+    "length_mm": [
+     535,
+     "manufacturer",
+     "yunji_up_datasheet",
+     "Depth."
+    ],
+    "width_mm": [
+     450,
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "height_mm": [
+     1050,
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "weight_kg": [
+     36,
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "compartments": [
+     "4 automatic doors; 23 L + 23 L, configurable as 1, 2 or 3 compartments; camera inside the compartment",
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "compartment_volume_l": [
+     46,
+     "manufacturer",
+     "yunji_up_datasheet",
+     "Total (23 + 23 L)."
+    ],
+    "min_pass_width_mm": [
+     550,
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "max_slope_deg": [
+     12,
+     "manufacturer",
+     "yunji_up_datasheet",
+     "With 15 kg load."
+    ],
+    "runtime": [
+     "13 h",
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "runtime_max_h": [
+     13,
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "auto_dock": [
+     "Contact charging; container docking",
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "navigation": [
+     "350° laser, SLAM",
+     "manufacturer",
+     "yunji_up_datasheet"
+    ],
+    "display": [
+     "10.1-inch, 1920×1080",
+     "manufacturer",
+     "yunji_up_datasheet"
+    ]
+   }
+  },
+  {
+   "slug": "yunji-upc40",
+   "manufacturer": "yunji",
+   "merge": true,
+   "name": "Yunji UPC40",
+   "category": "cleaning",
+   "status": "published",
+   "tasks": [
+    "scrubbing",
+    "sweeping",
+    "vacuuming",
+    "dust-mopping"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "hospitality",
+    "offices",
+    "retail",
+    "facility-management"
+   ],
+   "summary": "Four-in-one cleaning robot that scrubs, sweeps, vacuums and dust-mops with a 430 mm cleaning width and 20-litre clean and dirty water tanks. The manufacturer quotes up to 1,500 m² per hour and 6 hours of wet cleaning per charge.",
+   "limitations": [
+    "The 1,500 m²/h figure is a theoretical maximum; no practical area rate is published.",
+    "Figures come from a manufacturer datasheet that is not published online."
+   ],
+   "product_url": "https://en.yunjichina.com.cn/product_up.html",
+   "specs": {
+    "length_mm": [
+     620,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Depth."
+    ],
+    "width_mm": [
+     550,
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "height_mm": [
+     738,
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "weight_kg": [
+     70,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Approximately."
+    ],
+    "max_speed_ms": [
+     1.0,
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "cleaning_width_mm": [
+     430,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Edge distance 5 cm."
+    ],
+    "area_rate_theoretical_m2h": [
+     1500,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Maximum."
+    ],
+    "clean_tank_l": [
+     20,
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "waste_tank_l": [
+     20,
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "dust_capacity_l": [
+     3,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Dust bag 3 L; dustbin 1.5 L."
+    ],
+    "runtime": [
+     "6 h scrubbing, sweeping or vacuuming; 10 h dust mopping",
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "runtime_max_h": [
+     10,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Dust mopping."
+    ],
+    "battery": [
+     "50 Ah",
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "charging_time_h": [
+     2,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Approximately."
+    ],
+    "max_threshold_mm": [
+     15,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "Below 15 mm."
+    ],
+    "max_slope_deg": [
+     8,
+     "manufacturer",
+     "yunji_upc40_datasheet",
+     "At full load."
+    ],
+    "sensors": [
+     "1 × 2D LiDAR, 5 × 3D cameras (2 optional)",
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "elevator": [
+     "Lift linkage and access-control integration",
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "auto_dock": [
+     "Automatic charging and automatic draining",
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ],
+    "cleaning_modes": [
+     "Scrubbing, sweeping, vacuuming, dust mopping",
+     "manufacturer",
+     "yunji_upc40_datasheet"
+    ]
+   }
+  }
+ ]
+}
