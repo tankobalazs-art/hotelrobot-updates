@@ -1,0 +1,220 @@
+{
+ "_meta": {
+  "version": "feed-2026-12-05-still-pal",
+  "checked_at": "2026-12-05"
+ },
+ "sources": {
+  "still_amr_page": {
+   "title": "Autonomous mobile robots (AMR): AXH iGo / ACH iGo",
+   "publisher": "STILL GmbH",
+   "url": "https://www.still.de/en-DE/intralogistics-systems/automation-intralogistics/autonomous-mobile-robots.html",
+   "type": "manufacturer_page"
+  },
+  "pal_tiago_pro_page": {
+   "title": "TIAGo Pro product page",
+   "publisher": "PAL Robotics",
+   "url": "https://pal-robotics.com/robot/tiago-pro/",
+   "type": "manufacturer_page"
+  },
+  "pal_tiago_pro_docs": {
+   "title": "TIAGo Pro hardware overview",
+   "publisher": "PAL Robotics",
+   "url": "https://docs.pal-robotics.com/edge/hardware/tiagopro/hardware-overview",
+   "type": "manufacturer_datasheet"
+  }
+ },
+ "manufacturers": [
+  {
+   "slug": "still",
+   "name": "STILL",
+   "country": "DE",
+   "website": "https://www.still.de/",
+   "summary": "German intralogistics manufacturer (KION Group) whose iGo autonomous mobile robots move trolleys and pallets, including in hospital logistics."
+  },
+  {
+   "slug": "pal-robotics",
+   "name": "PAL Robotics",
+   "country": "ES",
+   "website": "https://pal-robotics.com/",
+   "summary": "Barcelona-based maker of mobile manipulators, humanoids and mobile bases for research and applied robotics."
+  }
+ ],
+ "robots": [
+  {
+   "slug": "still-axh-igo",
+   "manufacturer": "still",
+   "name": "STILL AXH iGo",
+   "generation": "AXH 10 iGo",
+   "category": "industrial-amr",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "material-transport"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "healthcare",
+    "industrial"
+   ],
+   "summary": "Low autonomous robot that drives under trolleys, grid boxes and pallets and lifts loads of up to 1,000 kg at up to 2.2 m/s. It is used in hospital supply tunnels, for example at LKH Graz.",
+   "limitations": [
+    "Needs a working aisle of at least 2.8 m for 90° load handover.",
+    "Built for heavy carts and pallets, not for room delivery."
+   ],
+   "product_url": "https://www.still.de/en-DE/intralogistics-systems/automation-intralogistics/autonomous-mobile-robots.html",
+   "specs": {
+    "payload_kg": [
+     1000,
+     "manufacturer",
+     "still_amr_page"
+    ],
+    "max_speed_ms": [
+     2.2,
+     "manufacturer",
+     "still_amr_page"
+    ],
+    "runtime": [
+     "Up to 8 h (one shift) per full charge; charges automatically from 30 % to 90 %",
+     "manufacturer",
+     "still_amr_page"
+    ],
+    "runtime_max_h": [
+     8,
+     "manufacturer",
+     "still_amr_page"
+    ],
+    "battery": [
+     "Lithium-ion",
+     "manufacturer",
+     "still_amr_page"
+    ],
+    "min_turn_width_mm": [
+     2800,
+     "manufacturer",
+     "still_amr_page",
+     "Minimum aisle for 90° load handover."
+    ],
+    "navigation": [
+     "SLAM with obstacle avoidance; 3D camera for load detection; two safety scanners",
+     "manufacturer",
+     "still_amr_page"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://data.still.de/assets/products/Intralogistic_Systems/AMR/AXH_ACH/images/AXH-Heckdiagonale-links.png",
+     "credit": "© STILL",
+     "source_url": "https://www.still.de/en-DE/intralogistics-systems/automation-intralogistics/autonomous-mobile-robots.html",
+     "title": "STILL AXH iGo – product image"
+    }
+   ]
+  },
+  {
+   "slug": "pal-tiago-pro",
+   "manufacturer": "pal-robotics",
+   "name": "PAL Robotics TIAGo Pro",
+   "generation": "TIAGo Pro",
+   "category": "mobile-manipulator",
+   "status": "published",
+   "review": "auto_extracted",
+   "created_at": "2026-12-05",
+   "tasks": [
+    "manipulation"
+   ],
+   "floors": [
+    "hard"
+   ],
+   "industries": [
+    "healthcare",
+    "retail",
+    "education"
+   ],
+   "summary": "Mobile manipulator with two 7-axis arms on an omnidirectional base and a lifting torso, built on open-source ROS 2. Each arm carries 3 kg, with 96 cm vertical and 240 cm horizontal reach.",
+   "limitations": [
+    "Positioned as a research and applied-development platform, not a turnkey hotel product."
+   ],
+   "product_url": "https://pal-robotics.com/robot/tiago-pro/",
+   "specs": {
+    "height_mm": [
+     [
+      1200,
+      1500
+     ],
+     "manufacturer",
+     "pal_tiago_pro_docs",
+     "Torso lift range."
+    ],
+    "weight_kg": [
+     95,
+     "manufacturer",
+     "pal_tiago_pro_docs"
+    ],
+    "length_mm": [
+     720,
+     "manufacturer",
+     "pal_tiago_pro_docs",
+     "Base footprint 500 × 720 mm."
+    ],
+    "width_mm": [
+     500,
+     "manufacturer",
+     "pal_tiago_pro_docs"
+    ],
+    "reach_mm": [
+     2400,
+     "manufacturer",
+     "pal_tiago_pro_page",
+     "Horizontal reach; vertical reach 96 cm."
+    ],
+    "interface": [
+     "2 × 7 DoF arms, 3 kg payload per arm, quick tool changer; ROS 2, EtherCAT",
+     "manufacturer",
+     "pal_tiago_pro_page"
+    ]
+   },
+   "media": [
+    {
+     "type": "image",
+     "url": "https://pal-robotics.com/wp-content/uploads/2025/09/Robot_TIAGo-Pro.webp",
+     "credit": "© PAL Robotics",
+     "source_url": "https://pal-robotics.com/robot/tiago-pro/",
+     "title": "PAL Robotics TIAGo Pro – product image"
+    }
+   ]
+  }
+ ],
+ "comparisons": [
+  {
+   "slug": "still-axh-igo-vs-mir-mir1350",
+   "robots": [
+    "still-axh-igo",
+    "mir-mir1350"
+   ],
+   "title": "STILL AXH iGo vs MiR1350",
+   "intro": "Two heavy autonomous mobile robots for pallets and large carts in hospital supply tunnels, warehouses and plants.",
+   "points": [
+    "MiR1350 carries the higher rated load (1,350 kg against 1,000 kg).",
+    "STILL AXH iGo is faster (2.2 m/s against 1.2 m/s) and is rated for one 8-hour shift per charge.",
+    "MiR publishes its full dimensions and weight (1,350 × 910 × 322 mm, 244 kg); STILL's page does not."
+   ]
+  },
+  {
+   "slug": "pudu-flashbot-arm-vs-pal-tiago-pro",
+   "robots": [
+    "pudu-flashbot-arm",
+    "pal-tiago-pro"
+   ],
+   "title": "PUDU FlashBot Arm vs PAL Robotics TIAGo Pro",
+   "intro": "Two dual-arm mobile robots: a delivery robot that presses lift buttons and opens doors itself, and an open research platform for manipulation tasks.",
+   "points": [
+    "Both have two 7-axis arms.",
+    "FlashBot Arm is built for hotel and building delivery without retrofitting lifts or doors; TIAGo Pro is positioned for research and applied development.",
+    "TIAGo Pro publishes 3 kg payload per arm and 240 cm horizontal reach."
+   ]
+  }
+ ]
+}
