@@ -1,0 +1,37 @@
+{
+ "_meta": {
+  "version": "feed-2026-12-06-images",
+  "checked_at": "2026-12-06"
+ },
+ "sources": {},
+ "robots": [
+  {
+   "slug": "elite-robobarista",
+   "manufacturer": "elite-robots",
+   "merge": true,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.prod.website-files.com/6606a41edd35aa51454cc948/696a4c2f6d770477375bb6e0_s1.jpg",
+     "credit": "© Elite Robots",
+     "source_url": "https://www.eliterobots.com/solutions/barista",
+     "title": "Elite Robots RoboBarista – product image"
+    }
+   ]
+  },
+  {
+   "slug": "still-axh-igo",
+   "manufacturer": "still",
+   "merge": true,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://data.still.de/assets/products/Intralogistic_Systems/AMR/AXH_ACH/images/AXH-Standardtrolley-Palette-Ladung.jpg",
+     "credit": "© STILL",
+     "source_url": "https://www.still.de/en-DE/intralogistics-systems/automation-intralogistics/autonomous-mobile-robots.html",
+     "title": "STILL AXH iGo carrying a pallet"
+    }
+   ]
+  }
+ ]
+}
