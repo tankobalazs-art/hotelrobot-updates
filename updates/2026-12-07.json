@@ -1,0 +1,62 @@
+{
+  "_meta": { "version": "weekly-2026-12-07", "checked_at": "2026-12-07" },
+  "sources": {
+    "gausium_mira_specs_2026_12": { "title": "Mira specifications", "publisher": "Gausium", "url": "https://gausium.com/specs/mira/", "type": "manufacturer_page" },
+    "lg_servebot_launch_news": { "title": "LG Introduces AI-Powered CLOi ServeBot for Hospitality and Healthcare", "publisher": "LG Electronics", "url": "https://www.lg.com/global/business/insights/business-news/news/lg-introduces-ai-powered-cloi-servebot-for-hospitality-and-healthcare/", "type": "manufacturer_page" }
+  },
+  "robots": [
+    {
+      "slug": "gausium-mira",
+      "manufacturer": "gausium",
+      "merge": true,
+      "specs": {
+        "min_turn_width_mm": [950, "manufacturer", "gausium_mira_specs_2026_12", "Minimum U-turn width."],
+        "brush_pressure_kg": [25, "manufacturer", "gausium_mira_specs_2026_12", "Maximum cleaning pressure."],
+        "cleaning_width_max_mm": [750, "manufacturer", "gausium_mira_specs_2026_12", "Sweeping mode; dust mopping width 720 mm."]
+      }
+    },
+    {
+      "slug": "lg-cloi-servebot-door",
+      "manufacturer": "lg",
+      "merge": true,
+      "media": [
+        {
+          "type": "image",
+          "url": "https://www.lg.com/content/dam/channelbtb/lgcom/global/hq/common/2025/insights/hq-business-news-2025-article-insights-240624-ai-powered-cloi-servebot-for-hospitality-and-healthcare-01.jpg",
+          "credit": "© LG Electronics",
+          "source_url": "https://www.lg.com/global/business/insights/business-news/news/lg-introduces-ai-powered-cloi-servebot-for-hospitality-and-healthcare/",
+          "title": "LG CLOi ServeBot – manufacturer press image"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "slug": "mitsubishi-electric-robot-elevator-integration-service-keenon-pilot",
+      "date": "2026-12-06",
+      "topic": "Market",
+      "title": "Mitsubishi Electric plans multi-brand robot–lift integration after Keenon pilot in Kuala Lumpur",
+      "summary": "Mitsubishi Electric Building Solutions will offer a standard service connecting service robots to lifts, access control and signage from April 2027, building on a Keenon delivery-robot installation in a Malaysian office tower.",
+      "html": "<p>Mitsubishi Electric Building Solutions (MEBS) says it will launch a Building-Robot Integration Service in Malaysia, Singapore, Thailand and Taiwan in April 2027. The service links robots from several manufacturers to a building's lifts, access-control gates and digital signage, so that delivery and cleaning robots can call a lift, change floors and pass secured doors without staff help.</p><p>MEBS will use pre-validated configurations to cut project engineering, with on-premises or cloud set-ups. Buildings need the company's One Beat Unit (OBU) lift interface, which can be retrofitted.</p><p>The service grew out of a project at Menara Chin Hin, the Kuala Lumpur headquarters of Chin Hin Group Property, where a Keenon robot now rides the building's Mitsubishi lifts to deliver between floors. The developer announced the project on 3 December; the robot model was not disclosed.</p><h2>What it means for buyers</h2><p>Lift integration is often the hardest part of a multi-floor robot project and usually depends on the lift maker. This offer is announced only for four Asian markets. European buyers should still ask their own lift supplier early which robot brands and interfaces it supports.</p>",
+      "sources": [
+        { "title": "Robotics & Automation News: Mitsubishi Electric to launch building-robot integration service across Asian markets", "url": "https://roboticsandautomationnews.com/2026/12/06/mitsubishi-electric-to-launch-building-robot-integration-service-across-asian-markets/108168/" },
+        { "title": "The Star: Chin Hin Group Property deploys autonomous delivery robot at headquarters", "url": "https://www.thestar.com.my/business/business-news/2026/12/04/chin-hin-group-property-deploys-autonomous-delivery-robot-at-headquarters" }
+      ],
+      "robots": [],
+      "manufacturers": ["keenon"]
+    },
+    {
+      "slug": "schluchsee-hotel-tests-eight-cleaning-robots",
+      "date": "2026-11-24",
+      "topic": "Hotels",
+      "title": "Black Forest hotel tests eight cleaning robots in public areas",
+      "summary": "Hotel Vier Jahreszeiten am Schluchsee in Germany has been running eight cleaning robots from two Chinese makers since November, mainly at night in corridors and halls.",
+      "html": "<p>Hotel Vier Jahreszeiten am Schluchsee, a resort hotel in Germany's Black Forest, began a trial with eight autonomous cleaning robots in November 2026. According to the trade portal Tageskarte, the machines come from two Chinese manufacturers, one supplying units for large halls and the other for corridors; the brands were not named. The robots work mostly at night in corridors and in the sports and games halls. General manager Matthias Jannusch puts the cleaning time for the 1,400 m² games hall at about three hours.</p><p>The hotel will judge the trial on cleaning quality, time required, acceptance by guests and staff, and maintenance effort, and plans to extend use step by step. The aim is to free staff for room cleaning, detail work and guest contact. The suppliers acknowledged that the robots do not yet work faultlessly in every situation.</p><h2>What it means for buyers</h2><p>Large public areas cleaned at night are a common first use case for hotels. Setting written test criteria before a pilot, as this hotel did, makes it easier to compare suppliers and decide on a wider roll-out.</p>",
+      "sources": [
+        { "title": "Tageskarte: Hotel Vier Jahreszeiten am Schluchsee testet acht Reinigungsroboter aus China", "url": "https://www.tageskarte.io/detail/hotel-vier-jahreszeiten-am-schluchsee-testet-acht-reinigungsroboter-aus-china.html" }
+      ],
+      "robots": [],
+      "manufacturers": []
+    }
+  ]
+}
